@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
-    "inquirer": "^7.1.0",
+    "inquirer": "^14.0.0",
     "mysql": "^2.18.1",
     "sql": "^0.78.0"
   },
